@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>✦ HD • Heaven's Doors • Alianzas ✦</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+
+<section class="hero">
+<div class="logo">Heaven's Doors </div>
+
+<p class="subtitle">
+Términos y Condiciones Oficiales de Alianza
+</p>
+</section>
+
+<div class="container">
+
+<div class="card">
+<h2>🤍Antes de Continuar🤍 </h2>
+
+<p>
+
+Para nosotros, las alianzas representan amistades reales, no simples acuerdos entre comunidades. Buscamos construir vínculos basados en la confianza, la convivencia y el apoyo mutuo, dejando de lado cualquier interés por conveniencia o popularidad.
+
+Valoramos la lealtad, el respeto y la buena comunicación, ya que creemos que son fundamentales para mantener una relación sana, duradera y beneficiosa para ambas partes.
+
+Todo lo establecido a continuación es recíproco y aplica de manera equitativa para ambas comunidades.
+
+</p>
+
+<p style="margin-top:15px;">
+“Las puertas de Heaven's Doors siempre estarán abiertas para quienes quieran formar parte de nuestra familia. “🤍
+</p>
+
+</div>
+
+<div class="card">
+<h2>1 - Respeto</h2>
+<p>
+Cualquier falta de respeto, incomodidad o acoso hacia miembros, administradores, co-líderes o líderes será revisada y podrá ser sancionada.
+</p>
+</div>
+
+<div class="card">
+<h2>2 - Avisos y Comunicaciones</h2>
+<p>
+Se solicita avisar sobre eventos, comunicados, actividades o cancelaciones con una anticipación aproximada de 3 a 7 días.
+</p>
+</div>
+
+<div class="card">
+<h2>3 - Reclutamiento y Robo de Miembros</h2>
+<p>
+No se permite intentar llevarse miembros del Clan HD a otros clanes.
+</p>
+</div>
+
+<div class="card">
+<h2>4 - Administración</h2>
+<p>
+Las decisiones importantes deberán tratarse directamente con el líder.
+</p>
+</div>
+
+<div class="card">
+<h2>5 - Respeto a las Reglas y Condiciones</h2>
+<p>
+Todos los integrantes deberán respetar las reglas base del clan.
+</p>
+</div>
+
+<div class="card">
+<h2>6 - Finalización de la Alianza</h2>
+<p>
+Si alguna de las partes desea finalizar la alianza deberá informar previamente.
+</p>
+</div>
+
+<div class="card">
+<h2>7 - Representación Oficial</h2>
+<p>
+Los temas importantes deberán tratarse únicamente entre líderes o representantes.
+</p>
+</div>
+
+<div class="card">
+<h2>8 - Colaboración y Apoyo</h2>
+<p>
+Se fomentarán eventos y actividades conjuntas.
+</p>
+</div>
+
+<div class="card">
+<h2>9 - Cambios Importantes</h2>
+<p>
+Todo cambio importante del clan deberá ser comunicado.
+</p>
+</div>
+
+<div class="card">
+<h2>10 - Contenido y Videos</h2>
+<p>
+Se podrán realizar colaboraciones relacionadas con videos y contenido.
+</p>
+</div>
+
+<div class="accept">
+
+<button class="btn" onclick="aceptar()">
+Aceptar Alianza ✦
+</button>
+
+<div id="resultado" class="result"></div>
+
+</div>
+
+<div class="footer">
+
+<p>
+Con esto, se espera poder crear un buen ambiente entre ambos clanes, apoyarse mutuamente y crecer juntos.
+</p>
+
+<div class="contact">
+
+<h3>📱 Contacto Oficial HD</h3>
+
+<a href="https://wa.me/523781091978" target="_blank">
++52 378 109 1978
+</a>
+
+</div>
+
+<div class="signature">
+✦ Alexa — Líder y Fundadora de Heaven's Doors ✦
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function aceptar(){
+
+document.getElementById("resultado").innerHTML=`
+🤍 Gracias por aceptar la propuesta de alianza con HD • Heaven's Doors.🤍
+
+<br><br>
+
+</a>
+`;
+
+}
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement("div");
+
+star.classList.add("star");
+
+star.style.left=Math.random()*100+"vw";
+star.style.top=Math.random()*100+"vh";
+star.style.animationDelay=Math.random()*3+"s";
+
+document.body.appendChild(star);
+
+}
+
+</script>
+
+</body>
+</html>
